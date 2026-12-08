@@ -1,0 +1,10 @@
+# Secrets: never commit a real key.
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local run outputs are regenerated every run.
+output/
